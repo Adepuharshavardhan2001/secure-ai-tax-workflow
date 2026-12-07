@@ -1,0 +1,5 @@
+TAX DOCUMENT 2023
+Client Name: John Doe
+SSN: 123-45-6789
+Gross Income: $85,000
+Deductions: $12,000
